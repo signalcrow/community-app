@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignalCrow CE</title>
+    <link rel="preload" href="composeApp.js" as="script" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+    <style>
+        html, body, #root {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            touch-action: none;
+            font-family: "Figtree", system-ui, -apple-system, sans-serif;
+            background-color: #eaeef4;
+        }
+        @media (prefers-color-scheme: dark) {
+            html, body, #root {
+                background-color: #000000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script defer src="composeApp.js"></script>
+</body>
+</html>
