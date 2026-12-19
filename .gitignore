@@ -1,0 +1,19 @@
+# Gradle & Kotlin
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+
+# macOS / Xcode
+.DS_Store
+xcuserdata/
+*.xcworkspace/xcuserdata/
+iosApp/Pods/
+iosApp/iosApp.xcworkspace/
+
+# Backups / env
+.env
+_flutter_backup/
